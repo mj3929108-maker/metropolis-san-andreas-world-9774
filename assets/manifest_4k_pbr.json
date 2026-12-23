@@ -1,0 +1,293 @@
+{
+  "project": "Metropolis San Andreas World",
+  "worldScale": "massive_aaa",
+  "estimatedSizeGb": 10,
+  "strictAntiCubePolicy": true,
+  "assets": [
+    {
+      "id": "asset-veh-glb",
+      "category": "vehicle",
+      "name": "BLACK_PHANTOM_Muscle_Car_Animated_3D_M.glb",
+      "resPath": "res://assets/models/vehicle_hero_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "a2a8c788ab8842398112639e284a6272",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 1506280,
+      "boundingBoxMeters": [
+        2.1,
+        1.9,
+        4.7
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "VehicleBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/a2a8c788ab8842398112639e284a6272/glb/4bf5439fe6d2497f9a712f1276c3031c/black_phantom_muscle_car__animated_3d_model.glb?AWSAccessKeyId=ASIAZ4EAQ242ELIP6NYD&Signature=RbiCCTLjRreiLpOEdZwLXJ29PMg%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJHMEUCIQCGHbRNv%2Bf6CqwAfgSquoW%2Bjafc73WCmJBvN5RBZm77hwIgaktBf438uPRCBnXoB%2FFiRDe1aBZlgjeqaIjJtv3K%2FVUqwQUITRAAGgw2Nzg4NzQzNzE4OTIiDGeN%2By%2F4iombtAlUfyqeBUH4bYGlTGCxfv5pIF7zmVdfoNYqVU7lUwrN3jpSqPQhgM7ZDUUjY8ZdvFyf6w1SuYFNfynAiVc974RL2xB4NgOUogG6axU6il6%2F5dEMU3yplWI4tC03A4mJXrGG5mDUReuBslXTPChGLjUXoHGEwBpW6KfY%2FGA%2BkQkJgECJGsakkjrq3zOcZpzNo4GV%2BquU%2F7ZO%2BJpLajKs67NG21QJiImmc%2FBtUhaE1QQ6%2F4K4QISRbC7thRIJWQxUG9u01jYPeuph%2BTt9OAGMGHSCm6RoU07c005OjWzqPfhRlsfalM%2Fb3s44lSqE0F9JJ%2ByskZ4aY4ON7KXaE7BHDo2wCE6cJOs2LjhD4hDRL71IqUHpuj0Mhn9AvynWVuxdZcOrNKmWA27gA593zlFaC5Q8swQ0IV6860cNK7AoHzWPBd0byFSp9vsp2Qp1vscs8VpcYXkzanPjpriv7dhknRXwH7gXX0SJmQLUbE3qnie5IGSB1P9acrt3GOIr7uCEVceiPLGXYt3wI%2BP%2FcY8BNQk5oAX1bjQzmrKl8nq0gnFgctD1tmmivk7TiX7ZSwRMxWb0dT%2BIvtW6R1qm%2Fy7%2BKA%2Fo8pYT1CQmLKY1qV7ByyvicmASZgsytWca%2Bp3%2BuZauaV%2BmnQ2Sbm2HIN68tP0e1pmcR%2BkQoBIdPbMh3KHR4VQmPVhf4vMJc7EkCbNvAI%2BtkrnVJcOuQEyKKp%2Fb4k%2BF%2F3hGfP64hiJJREw1%2Bs99Nw7MJoj6Ka5fviNev1cQ1kEll6qN4kmCPJSXuFnr6MSoL%2BMnT2R3qObyTtI94FlWCUH7ylejXt0SZ4nI%2Fa5j9gaRybCuBJicq7YCCGGe77qrknk%2FUCl%2BDQgEQsU7omnMPxBIx%2BPGjvWuPQoWIeJKL94o5%2F%2FF020wi%2BOw2QY6ogGnf5BI5oCxZ%2BMWKWMkJjFxyF67cXfzQ%2Fe6qU%2F8Q9pKGyyQvwJAvIKXKuPH%2FNtgFoVznyGuHScfq9Gfwj9tNNqkBpYdmosHe%2FKLOZqfFg88LB2ABSfJDjlsGYhR%2Fui5PvizO1uwO5mN3GAuc79xVi9sUYA%2F0357A2XFzQluH8jhLlUy16b4YH6QMpepzfzIGilSEcw8vz%2BesVR6olD8p3PS8DA%3D&Expires=1798060838"
+    },
+    {
+      "id": "asset-veh-alt-glb",
+      "category": "vehicle_alt",
+      "name": "Police_Patrol_Interceptor_4K.glb",
+      "resPath": "res://assets/models/vehicle_secondary_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 520000,
+      "boundingBoxMeters": [
+        2,
+        1.8,
+        4.5
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "VehicleBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-char-glb",
+      "category": "character",
+      "name": "Operator_Full_Rig_SkeletonIK_4K.glb",
+      "resPath": "res://assets/models/operator_ik_4k.glb",
+      "source": "Tripo3D API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 385000,
+      "boundingBoxMeters": [
+        0.8,
+        1.82,
+        0.5
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "CharacterBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-npc-glb",
+      "category": "npc",
+      "name": "Squad_Mercenary_NPC_Rig_4K.glb",
+      "resPath": "res://assets/models/npc_squad_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 245000,
+      "boundingBoxMeters": [
+        0.8,
+        1.8,
+        0.5
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "CharacterBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-weapon-glb",
+      "category": "weapon",
+      "name": "AR15_Compact.glb",
+      "resPath": "res://assets/models/rifle_tactical_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "ca58beb4192e4f449904cfbe5d0ed279",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 49459,
+      "boundingBoxMeters": [
+        0.18,
+        1.15,
+        0.45
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/ca58beb4192e4f449904cfbe5d0ed279/glb/f7f46aaaf279446ba2789d3ef79e70c5/ar15_compact.glb?AWSAccessKeyId=ASIAZ4EAQ242AD4ZRB7S&Signature=CkHjmsx6Yvnw40foCK%2BaMyBF1jg%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJIMEYCIQC9OgkHpu%2FElNDqJL9U2rHyoI3BQpBgCFymVlNHBLx%2FkwIhAOj8np%2BQvLsWvR973dyAWZRs2q2JQ1hdXsxdioIk%2Bl9YKsEFCE4QABoMNjc4ODc0MzcxODkyIgyQ8qMlqtzXFSTqtKYqngW43iudntKOEryWoYCAW%2BjvOOV0%2Ffztfw4yDfUCDsn0LAWKMPrecmIriI7v%2BMzotaqb3tn1JAlnIAX2xsB6P7FN0InqNwxc6y%2Fc7Z8Nw%2F5FND9OePZiWoB6dcWmr%2Bxr8VRbuLVchO65NuwhHbNz%2BRllbZ8xlpi7cVceEVZ1ohRjouQnDS788PpJeuSGuxTnEJmYRd3iLTOkDmLMdQCYB0bxvsqPoHbI0qVdb6CNgkvzWgJpa5c6aMmdvVp0AW2xlvzCm5nX5CgMatlokMnVATiJlWh4MHJsdGcjSxBzk67V8IsZAICHZ6WD3cWxm9v3ipoOPea8Ornk5gDoK4gdBQxJLVLmsm6oT6T6ABjXkHBJ5oYn38WOt%2FdYnFh3ID3C8ylLKi2z7CjPYo%2B55k6BHgfkDD6e0b1UCoUeKQiCUqYrNAgRDA4qbgJkaEf8CrgSlAQQ9a4gfl4tEepIqUapuggrhYzrash3TTCPuJS3mFsa6TEjvFf3fbV%2BPLG%2BSH7s5RlDerzNW5c7ZdEueOriTZ0EekFbOGYX9OhPW0lz7tidq%2BTUf1fp2K43w1LniGujKTKRpI3hleS%2B4czr4%2Bau7xbX%2FGrBokxTVy%2FjyXMicURaQCJ%2Fx1ZNZyT9upca07wEO3rQyGN5YJ44NUR6BOEJRG83kdz0SKhTjmnInMVwuDO8o8BSfOFJOoUQxNFHlvsEpWKIs5CDEdtyYOSqOVlXewvlY%2BQNzVKWchtKyKd1Bpwi1xdUwCABf%2BM%2B6u5inbWI4g9ROFR0kKu%2Bt9gZ1OhF9CMbLq2PHil91dJaMm%2BIGgGrxLuRg2%2Fty%2FL26TipZnGFVuwkNxszQYp%2FlQpyJQuFNh2RIJPJKnSv%2FVWqnyPeF4X%2B8YF8avCosodmx5bc2GufMIrcsNkGOqEBM52Zt7vNZEzUpfKl%2Bd9xfiwAW%2Bc0tbg9cdzsgiROWx7T%2BRk5Dvh0Zq%2BHs%2BtnjZC2dLfOmG%2BhE18tpkc%2FMLqv2u34jjwRB%2BAIf%2FZh6g1rwIodi3daDma7nBNbLIco%2FiAFRmc%2FhslQrju1PaJrCFOEyxQXi4artOXl%2BiMQOLa3exnC28x72segoXZX4K1zQ7OSz0FmtiYZmNwbNUaLFK7ji58%3D&Expires=1798060838"
+    },
+    {
+      "id": "asset-weapon-alt-glb",
+      "category": "weapon_alt",
+      "name": "Tactical_Sidearm_Holster_4K.glb",
+      "resPath": "res://assets/models/sidearm_gear_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 92000,
+      "boundingBoxMeters": [
+        0.14,
+        0.42,
+        0.2
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-boss-glb",
+      "category": "boss",
+      "name": "Heavy_Boss_Colossus_Ultra2M.glb",
+      "resPath": "res://assets/models/boss_apex_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 1850000,
+      "boundingBoxMeters": [
+        6.4,
+        7.2,
+        13.5
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "CharacterBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-env-glb",
+      "category": "environment",
+      "name": "Metropolis_District_Road_Kit_Ultra2M.glb",
+      "resPath": "res://assets/models/terrain_environment_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 1620000,
+      "boundingBoxMeters": [
+        512,
+        48,
+        512
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-building-glb",
+      "category": "building",
+      "name": "_FREE_Atlanta_Corperate_Office_Buildin.glb",
+      "resPath": "res://assets/models/architecture_landmark_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "d96380fb001345cca9a9be121f3e43d5",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 37290,
+      "boundingBoxMeters": [
+        42,
+        68,
+        42
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/d96380fb001345cca9a9be121f3e43d5/glb/5bded016c3184f4795e4487932014f43/free__atlanta_corperate_office_building.glb?AWSAccessKeyId=ASIAZ4EAQ242KSTUMWUW&Signature=sOsmrHcCXTVY3ExBT0guMBdfRWU%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJHMEUCIQCugmygxmyNWKo6vVWFYZbCmn%2F9cHNxkaabtmFPjshxCAIgDE1RgewpsgJSgVlbDmjBWCSHYywY17f9Wmti%2B0t3A8cqwQUIThAAGgw2Nzg4NzQzNzE4OTIiDJWWv%2B4AzFWqKU7kviqeBf2q%2FdwPbMRTFS1HCRjZcByZGHvgaFX5QtwMl1QqMT%2B3tt9j56AhM7a1wpGD6S6EJTow4r9kZQablbctWDEqjY8%2FFdbLQxdjasWrj6S9erHjAyZun6%2BJ%2B%2BCm283t2tT3QIIV6Gmze2DoPDECJWm6UeT2Idm9kMn4b%2BFNu64zZu%2BfO9dyrKdjoYDhpyAOWqnmDZQ4dSMiipnJLPXwvSokTbIGMTqCHEvXGIZfR6jciR1LWOGmzrgRYe403eeqncqw23QTDWckblse2KawJsW6dtTBE316w207kusqUdftqzIebrL1wbolJw5SPWuQ8%2Bkp5sryCZk0Sfx9cHXK9enLh5uaGo71iJYN0DLABwGquJQZMujjAIOJcgvdZyB58IYcpSuwhgAeRx9wqKZwt4Ca06NX%2BfjcmD%2Ba5%2B4DzGwyAwBDmt%2F0IsG0iNXnpgoETThfFnWtOp1IjJcWhMpEqFUPo7VTfs%2FKkCTvHqXP5CsQN%2F3CK5Xdx4gQ6bGYjN3dFd%2FQsBkekGHc%2BgqpLyvHTlpYyDJFd%2FbNsScv6%2FxZ0Gd%2BgudqXecJ3F7dLFOv57zPSm0ngy4G1LW38gxUT55db2bSieZG2R6MQm2XVJF5I4hAYhK%2B7%2BenrUxTR8BacyOEHGWXB0PJ11%2BeK7yMbya5a2KU5xKxGlhT5Vddw7c2%2Fx%2B%2BRgMxXh%2F9gf8BQKRo8K4xSlyLjFwjY4cg75DX6Q11av70m8zyEON1uF%2Bib061H50%2FND74GludHP%2Fygzz6iQa3txo3kFpK6xJvgXwhUcbMtYTwOekoX%2F%2F2jGgUwz%2B6m91lPVIvVv1%2FaApUfXt0Nl6BRG1lEjn9TM7aHbIGpT%2BcwJkspP8uc%2BXQGaw3ZafWquR7s4OisjUlkg%2FAJQXA7kzRRHYw5eGw2QY6ogEgZu1z9EAzNE6RlOFPRDgwAekPdbvmcHDA3Io5Qb1O5qdJiLJSWs4DSHKwH06FiKl1U396QJAuBwdjluzm%2FscbXoWF5J8wjjlG4Vc%2FPXBL2b48okIrU%2BDgiPncUa%2FY0rcmRGeCOwxNAA1H%2B4J9Ii4kVEsXcE577SA01UUJIEBS%2FZ7wM4Vr5VBS6aOnsEiWm3A%2FTR%2FcvVy0bQcb6r0JU9%2FBTis%3D&Expires=1798060839"
+    },
+    {
+      "id": "asset-foliage-glb",
+      "category": "foliage",
+      "name": "Photoscanned_Cliffs_Forest_Foliage_4K.glb",
+      "resPath": "res://assets/models/nature_foliage_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 410000,
+      "boundingBoxMeters": [
+        18,
+        14,
+        18
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-prop-glb",
+      "category": "prop",
+      "name": "AAA_Modular_World_Props_Pack_4K.glb",
+      "resPath": "res://assets/models/world_props_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 185000,
+      "boundingBoxMeters": [
+        2.4,
+        2.2,
+        2.4
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-aircraft-glb",
+      "category": "aircraft",
+      "name": "Tactical_Helicopter_Jet_4K.glb",
+      "resPath": "res://assets/models/aerial_unit_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 640000,
+      "boundingBoxMeters": [
+        9.5,
+        4.2,
+        14
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "CharacterBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-audio-sfx",
+      "category": "audio",
+      "name": "Dynamic_World_Ambience.wav",
+      "resPath": "res://assets/audio/ambient_sfx.wav",
+      "source": "Audio Library",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 0,
+      "boundingBoxMeters": [
+        0,
+        0,
+        0
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "AudioStreamPlayer3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-audio-weapons",
+      "category": "audio",
+      "name": "Combat_Ballistics_Impacts_3D.wav",
+      "resPath": "res://assets/audio/combat_weapons.wav",
+      "source": "Audio Library",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 0,
+      "boundingBoxMeters": [
+        0,
+        0,
+        0
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "AudioStreamPlayer3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-audio-athan",
+      "category": "audio",
+      "name": "Makkah_Al_Mukarramah_Athan.wav",
+      "resPath": "res://assets/audio/makkah_athan.wav",
+      "source": "Audio Library",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 0,
+      "boundingBoxMeters": [
+        0,
+        0,
+        0
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "AudioStreamPlayer3D",
+      "downloadUrl": ""
+    }
+  ]
+}
